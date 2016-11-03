@@ -9,11 +9,11 @@
 
 ### TODO List (2016-11-03)
 
-- [] Social Media Publicity (Suraj and Ganesh) (In Progress)
-- [] Contact booth Vendor (ptoraska) 2016-11-10
-- [] Get conference call Number (Rupali) 2016-11-10 (In Progress)
-- [] How to popularize about PyCon Pune CFP Submission Advertisement, Contacting People, Companies (Suraj, Ganesh, Avinash, Pramod, Trishna)
-- [] Registrations   (sayan) 2016-11-10
-- [] Updates on Sponshership Prospectus
-- [] Create FAQs about PyCon Pune (Trishna, Pooja)
-- [] Invite Local Volunteers for next meeting (ChandanKumar)
+- [ ] Social Media Publicity (Suraj and Ganesh) (In Progress)
+- [ ] Contact booth Vendor (ptoraska) 2016-11-10
+- [ ] Get conference call Number (Rupali) 2016-11-10 (In Progress)
+- [ ] How to popularize about PyCon Pune CFP Submission Advertisement, Contacting People, Companies (Suraj, Ganesh, Avinash, Pramod, Trishna)
+- [ ] Registrations   (sayan) 2016-11-10
+- [ ] Updates on Sponshership Prospectus
+- [ ] Create FAQs about PyCon Pune (Trishna, Pooja)
+- [ ] Invite Local Volunteers for next meeting (ChandanKumar)
